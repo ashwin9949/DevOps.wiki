@@ -13,6 +13,12 @@ If x is not a number or if base is given, then x must be a string, bytes, or byt
 Convert a string or number to a floating point number, if possible
 
 ## bool
+bool(o: object=...)
+
+bool(x) -> bool
+
+Returns True when the argument x is true, False otherwise. The builtins True and False are the only two instances of the class bool. The class bool is a subclass of the class int, and cannot be subclassed
+
 ## str -string, all chars
 str(o: object=...) str(o: bytes, encoding: str=..., errors: str=...)
 
