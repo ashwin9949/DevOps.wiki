@@ -23,13 +23,13 @@ Create a new string object from the given object. If encoding or errors is speci
 ## list
 list() list(iterable: Iterable[_T])
 
-Built-in **mutable **sequence.
+Built-in **mutable** sequence.
 
 If no argument is given, the constructor creates a new empty list. The argument must be an iterable if specified.
 ## tuple
 tuple(iterable: Iterable[_T_co]=...)
 
-Built-in **immutable **sequence.
+Built-in **immutable** sequence.
 
 If no argument is given, the constructor returns an empty tuple. If iterable is specified the tuple is initialized from iterable's items.
 
