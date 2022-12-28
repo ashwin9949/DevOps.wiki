@@ -24,6 +24,7 @@ Create a new string object from the given object. If encoding or errors is speci
 list() list(iterable: Iterable[_T])
 
 Built-in **mutable** sequence.
+(immutable - unchanging over time or unable to be changed. "an immutable fact")
 
 If no argument is given, the constructor creates a new empty list. The argument must be an iterable if specified.
 ## tuple
