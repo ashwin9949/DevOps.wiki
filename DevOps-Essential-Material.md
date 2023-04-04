@@ -5,3 +5,6 @@ https://www.linkedin.com/posts/babar-zuberi-1b018114_devops-kubernetes-kubernete
 [DevOps interview guide-1.pdf](https://github.com/ashwin9949/DevOps/files/11148619/DevOps.interview.guide-1.pdf)
 
 [Everything about DevOps.pdf](https://github.com/ashwin9949/DevOps/files/11148621/Everything.about.DevOps.pdf)
+
+docker notes:
+https://github.com/palakbhawsar98/Docker-Notes
